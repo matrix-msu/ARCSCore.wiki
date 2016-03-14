@@ -1,4 +1,4 @@
-**Information about 1 field data collection unit when archaeological research was conducted.**
+Information about 1 **field data collection unit** when archaeological research was conducted.
 
 _These fields should be defined as completely as possible at the time of the initial setup of ARCS for a project, updates to these records will be possible whenever relevant metadata comes to light._
 
