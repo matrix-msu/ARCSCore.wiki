@@ -1,37 +1,99 @@
-Information about the period of time (season/campaign) during which archaeological research was conducted.
+**Information about the period of time (season/campaign) during which archaeological research was conducted.**
 
-These fields should be defined as completely as possible at the time of the initial setup of ARCS for a project, but updates to these records will be possible whenever relevant metadata comes to light.
+_These fields should be defined as completely as possible at the time of the initial setup of ARCS for a project, but updates to these records will be possible whenever relevant metadata comes to light._
 
-SEASON dcterms:hasPart EXCAVATION - SURVEY 
+SEASON dcterms:isPartOf PROJECT
 
-Or sometimes...
+[Link to the versioned cvs page for this metadata level](https://github.com/matrix-msu/ARCSCore/blob/master/ARCS_2_SeasonSchema.csv)
 
-SEASON dcterms:hasPart RESOURCE
+##Project Associator
+**Data Type:** Associator
 
-Project Associator
+**Definition:** KORA identifier for the Project record that describes the overarching archaeological enterprise when this field research season took place.
 
-Title
+##Title
+**Data Type:** Text
 
-Type
+**Definition:** Title given to a particular physical configuration of the named project in an officially-defined short span of time.
 
-Director
+##Type
+**Data Type:** Multi-list
 
-Registrar
+**Definition:** Particular type of season (e.g. session, excavation, study).
 
-Sponsor
+**Comments:** Define local controlled vocabulary for each project. 
 
-Contributor
+Isthmia choices: Survey | Excavation | Study
+[Click here for full list of Isthmia terms.](https://docs.google.com/a/ msu.edu/spreadsheets/d/1 VdOipeBvhOLRHo69wfv- vMAhpDqRbDEsdOyqmxp Om8Y/edit?usp=sharing)
 
-Contributor Role
+##Director
+**Data Type:** Multi-list
 
-Contributor and Contributor Role
+**Definition:** Person(s) who bear(s) responsibility for the execution of the season.
 
-Earliest Date
+**Comments:** Develop and maintain a project-specific list of standardized name or use resources like ORCID or FOAF for registries or dictionaries of consistent and unique names.
 
-Latest Date
+##Registrar
+**Data Type:** Multi-list
 
-Terminus Ante Quem
+**Definition:** Person(s) in an official position responsible for accurately recording season data.
 
-Terminus Post Quem
+**Comments:** Develop and maintain a project-specific list of standardized name or use resources like ORCID or FOAF for registries or dictionaries of consistent and unique names.
 
-Description
+##Sponsor
+**Data Type:** Multi-list
+
+**Definition:** Entity/entities supporting the season.
+
+**Comments:** Develop and maintain a project-specific list of standardized name or use resources like ORCID or FOAF for registries or dictionaries of consistent and unique names.
+
+##Contributor
+**Data Type:** List
+
+**Definition:** Person(s) who participated in the project during this particular season.
+
+**Comments:** Develop and maintain a project-specific list of standardized name or use resources like ORCID or FOAF for registries or dictionaries of consistent and unique names. 
+
+Identify the role(s) this contributor played during this season in the Contributor Role field. Add additional Contributor and Contributor Role field pairs for more than 1 Contributor.
+
+##Contributor Role
+**Data Type:** Multi-list
+
+**Definition:** Part or roles played by person identified in Contributor field.
+
+**Comments:** Define local controlled vocabulary for each project. 
+
+Isthmia choices: Photographer | Director | Assistant Director | Field Director | Archivist | Conservator | Architect | Trench Supervisor | Excavator | Student Volunteer
+[Click here for full list of Isthmia terms:](https://docs.google.com/a/ msu.edu/spreadsheets/d/1 VdOipeBvhOLRHo69wfv- vMAhpDqRbDEsdOyqmxp Om8Y/edit?usp=sharing)
+
+##Contributor/Contributor Role
+**Data Type:** List/Multi-list
+
+**Definition:** Additional pairs of fields to accommodate the names and roles of other Contributors from this Season.
+
+##Earliest Date
+**Data Type:** Date
+
+**Definition:** Earliest date associated with project activity in this particular season, expressed in yyyy/mm/dd format.
+
+##Latest Date
+**Data Type:** Date
+
+**Definition:** Latest date associated with project activity in this particular season, expressed in yyyy/mm/dd format.
+
+##Terminus Ante Quem
+**Data Type:** Date
+
+**Definition:** Date at which the project location studied in this season begins to exhibit evidence of human activity.
+
+**Comments:** This field should be inclusive of data recorded on the EXCAVATION - SURVEY and ARCHIVAL OBJECT levels and also should be recorded at the PROJECT level.
+
+##Terminus Post Quem
+**Data Type:** Date
+
+**Definition:** Date at which the project location studied in this season ceases to exhibit evidence of human activity.
+
+##Description
+**Data Type:** Text
+
+**Definition:** Concise narrative outlining the season, its goals, duration, outputs, etc.
