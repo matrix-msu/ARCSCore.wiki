@@ -3,6 +3,8 @@ project in the modern era and the project location in antiquity.
 
 Define these fields as completely as possible at the time of the initial setup of ARCS for a project, but any relevant metadata omitted at this point can be entered for an individual resource and used to supplement/edit a field at a later time.
 
+PROJECT dcterms:hasPart SEASON
+
 [Link to the versioned cvs page for this metadata level](https://github.com/matrix-msu/ARCSCore/blob/master/ARCS_1_ProjectSchema.csv#L1)
 
 ## Name
