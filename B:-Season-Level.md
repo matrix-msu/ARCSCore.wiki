@@ -24,6 +24,7 @@ SEASON dcterms:isPartOf PROJECT
 **Comments:** Define local controlled vocabulary for each project. 
 
 Isthmia choices: Survey | Excavation | Study
+
 [Click here for full list of Isthmia terms.](https://docs.google.com/a/ msu.edu/spreadsheets/d/1 VdOipeBvhOLRHo69wfv- vMAhpDqRbDEsdOyqmxp Om8Y/edit?usp=sharing)
 
 ##Director
@@ -64,6 +65,7 @@ Identify the role(s) this contributor played during this season in the Contribut
 **Comments:** Define local controlled vocabulary for each project. 
 
 Isthmia choices: Photographer | Director | Assistant Director | Field Director | Archivist | Conservator | Architect | Trench Supervisor | Excavator | Student Volunteer
+
 [Click here for full list of Isthmia terms:](https://docs.google.com/a/ msu.edu/spreadsheets/d/1 VdOipeBvhOLRHo69wfv- vMAhpDqRbDEsdOyqmxp Om8Y/edit?usp=sharing)
 
 ##Contributor/Contributor Role
