@@ -29,7 +29,7 @@ For Isthmia: resource dependent code that uniquely identifies a an artifact or a
 
 Choice: jpeg...
 
-[Click here for full list of Isthmia terms.](https://docs.google.com/a/ msu.edu/spreadsheets/d/1 VdOipeBvhOLRHo69wfv- vMAhpDqRbDEsdOyqmxp Om8Y/edit?usp=sharing)
+[Click here for full list of Isthmia terms.](https://docs.google.com/spreadsheets/d/1VdOipeBvhOLRHo69wfv-vMAhpDqRbDEsdOyqmxpOm8Y/edit#gid=1898732664)
 
 ##Type
 **Data Type:** List [dcterms:type]
@@ -44,7 +44,7 @@ StillImage = Static visual representation other than text (used for drawings, pl
 
 Text = Consisting primary of words for reading
 
-[Click here for full list of Isthmia terms.](https://docs.google.com/a/ msu.edu/spreadsheets/d/1 VdOipeBvhOLRHo69wfv- vMAhpDqRbDEsdOyqmxp Om8Y/edit?usp=sharing)
+[Click here for full list of Isthmia terms.](https://docs.google.com/spreadsheets/d/1VdOipeBvhOLRHo69wfv-vMAhpDqRbDEsdOyqmxpOm8Y/edit#gid=1898732664)
 
 ##Page Identifier
 **Data Type:** Text [dcterms:identifier]
@@ -114,7 +114,7 @@ Public = Display name on website
 
 Private = Do not display name
 
-[Click here for full list of Isthmia terms.](https://docs.google.com/a/msu.edu/spreadsheets/d/1 VdOipeBvhOLRHo69wfv- vMAhpDqRbDEsdOyqmxp Om8Y/edit?usp=sharing)
+[Click here for full list of Isthmia terms.](https://docs.google.com/spreadsheets/d/1VdOipeBvhOLRHo69wfv-vMAhpDqRbDEsdOyqmxpOm8Y/edit#gid=1898732664)
 
 ##Rights
 **Data Type:** Multi-list [dcterms:rights]
