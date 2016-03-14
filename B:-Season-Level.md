@@ -31,7 +31,7 @@ _SEASON dcterms:hasPart RESOURCE_
 
 Isthmia choices: Survey | Excavation | Study
 
-[Click here for full list of Isthmia terms.](https://docs.google.com/a/ msu.edu/spreadsheets/d/1 VdOipeBvhOLRHo69wfv- vMAhpDqRbDEsdOyqmxp Om8Y/edit?usp=sharing)
+[Click here for full list of Isthmia terms.](https://docs.google.com/spreadsheets/d/1VdOipeBvhOLRHo69wfv-vMAhpDqRbDEsdOyqmxpOm8Y/edit#gid=805984711)
 
 ##Director
 **Data Type:** Multi-list
