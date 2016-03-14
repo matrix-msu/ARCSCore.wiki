@@ -4,11 +4,11 @@ These fields should be defined as completely as possible at the time of the init
 
 _SEASON dcterms:isPartOf PROJECT_
 
-SEASON dcterms:hasPart EXCAVATION - SURVEY 
+_SEASON dcterms:hasPart EXCAVATION - SURVEY_
 
-Or sometimes...
+_Or sometimes..._
 
-SEASON dcterms:hasPart RESOURCE_
+_SEASON dcterms:hasPart RESOURCE_
 
 [Link to the versioned cvs page for this metadata level](https://github.com/matrix-msu/ARCSCore/blob/master/ARCS_2_SeasonSchema.csv)
 
