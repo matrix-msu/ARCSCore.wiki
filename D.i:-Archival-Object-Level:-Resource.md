@@ -44,7 +44,7 @@ For more information about the coding structure at Isthmia, consult the lengthy 
 
 Isthmia choices: Notebook | Inventory card | Photograph | Plan or elevation | Drawing | Report | Photographic Negative...
 
-[Click here for full list of Isthmia terms.](https://docs.google.com/a/ msu.edu/spreadsheets/d/1 VdOipeBvhOLRHo69wfv- vMAhpDqRbDEsdOyqmxp Om8Y/edit?usp=sharing)
+[Click here for full list of Isthmia terms.](https://docs.google.com/spreadsheets/d/1VdOipeBvhOLRHo69wfv-vMAhpDqRbDEsdOyqmxpOm8Y/edit#gid=956026279)
 
 ##Title
 **Data Type:** Text [dcterms:title]
@@ -78,7 +78,7 @@ If the same Creator played more than one role (i.e. a Photographer who was also 
 
 Isthmia choices: Photographer | Director | Assistant Director | Field Director | Archivist | Conservator | Architect | Trench Supervisor | Excavator ...
 
-[Click here for full list of Isthmia terms.](https://docs.google.com/a/ msu.edu/spreadsheets/d/1 VdOipeBvhOLRHo69wfv- vMAhpDqRbDEsdOyqmxp Om8Y/edit?usp=sharing)
+[Click here for full list of Isthmia terms.](https://docs.google.com/spreadsheets/d/1VdOipeBvhOLRHo69wfv-vMAhpDqRbDEsdOyqmxpOm8Y/edit#gid=956026279)
 
 ##Earliest Date
 **Data Type:** Date [dcterms:created]
@@ -122,7 +122,7 @@ For recommendations to standardize and document approach to this field, click [h
 
 Isthmia choices: English | Greek...
 
-[Click here for full list of Isthmia terms.](https://docs.google.com/a/ msu.edu/spreadsheets/d/1 VdOipeBvhOLRHo69wfv- vMAhpDqRbDEsdOyqmxp Om8Y/edit?usp=sharing)
+[Click here for full list of Isthmia terms.](https://docs.google.com/spreadsheets/d/1VdOipeBvhOLRHo69wfv-vMAhpDqRbDEsdOyqmxpOm8Y/edit#gid=956026279)
 
 ##Description
 **Data Type:** Text [dcterms:description]
@@ -145,7 +145,7 @@ Use for all resources in repository including documents, images, maps, and photo
 
 **Comments:** Choices: Good | Fair | Poor...
 
-[Click here for full list of Isthmia terms.](https://docs.google.com/a/ msu.edu/spreadsheets/d/1 VdOipeBvhOLRHo69wfv- vMAhpDqRbDEsdOyqmxp Om8Y/edit?usp=sharing)
+[Click here for full list of Isthmia terms.](https://docs.google.com/spreadsheets/d/1VdOipeBvhOLRHo69wfv-vMAhpDqRbDEsdOyqmxpOm8Y/edit#gid=956026279)
 
 ##Rights
 **Data Type:** Text [dcterms:rights]
@@ -166,7 +166,7 @@ Use for all resources in repository including documents, images, maps, and photo
 
 Isthmia choices: Closed | Metadata | Metadata and digital file...
 
-[Click here for full list of Isthmia terms.](https://docs.google.com/a/ msu.edu/spreadsheets/d/1 VdOipeBvhOLRHo69wfv- vMAhpDqRbDEsdOyqmxp Om8Y/edit?usp=sharing)
+[Click here for full list of Isthmia terms.](https://docs.google.com/spreadsheets/d/1VdOipeBvhOLRHo69wfv-vMAhpDqRbDEsdOyqmxpOm8Y/edit#gid=956026279)
 
 ##Repository
 **Data Type:** List [dcterms:source]
