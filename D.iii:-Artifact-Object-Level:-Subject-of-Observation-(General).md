@@ -42,7 +42,7 @@ For Isthmia: resource dependent code that uniquely identifies a an artifact or a
 
 Isthmia choices: Arretine | Black Figure | Candarli ...
 
-[Click here for full list of Isthmia terms.](https://docs.google.com/a/ msu.edu/spreadsheets/d/1 VdOipeBvhOLRHo69wfv- vMAhpDqRbDEsdOyqmxp Om8Y/edit?usp=sharing)
+[Click here for full list of Isthmia terms.](https://docs.google.com/spreadsheets/d/1VdOipeBvhOLRHo69wfv-vMAhpDqRbDEsdOyqmxpOm8Y/edit#gid=0)
 
 ##Artifact - Structure Type
 **Data Type:** Multi-list [dcterms:subject]
@@ -53,7 +53,7 @@ Isthmia choices: Arretine | Black Figure | Candarli ...
 
 Isthmia choices: Amphora | Antefix | Ashlar | Base ...
 
-[Click here for full list of Isthmia terms.](https://docs.google.com/a/ msu.edu/spreadsheets/d/1 VdOipeBvhOLRHo69wfv- vMAhpDqRbDEsdOyqmxp Om8Y/edit?usp=sharing)
+[Click here for full list of Isthmia terms.](https://docs.google.com/spreadsheets/d/1VdOipeBvhOLRHo69wfv-vMAhpDqRbDEsdOyqmxpOm8Y/edit#gid=0)
 
 ##Artifact - Structure Type Qualifier
 **Data Type:** Text
@@ -69,7 +69,7 @@ Isthmia choices: Amphora | Antefix | Ashlar | Base ...
 
 Isthmia choices: Bone (Human) | Bronze ...
 
-[Click here for full list of Isthmia terms.](https://docs.google.com/a/ msu.edu/spreadsheets/d/1 VdOipeBvhOLRHo69wfv- vMAhpDqRbDEsdOyqmxp Om8Y/edit?usp=sharing)
+[Click here for full list of Isthmia terms.](https://docs.google.com/spreadsheets/d/1VdOipeBvhOLRHo69wfv-vMAhpDqRbDEsdOyqmxpOm8Y/edit#gid=0)
 
 ##Artifact - Structure Technique
 **Data Type:** Multi-list
@@ -80,7 +80,7 @@ Isthmia choices: Bone (Human) | Bronze ...
 
 Isthmia choices: Chiseled | Drafted | Fired | Flaked ...
 
-[Click here for full list of Isthmia terms.](https://docs.google.com/a/ msu.edu/spreadsheets/d/1 VdOipeBvhOLRHo69wfv- vMAhpDqRbDEsdOyqmxp Om8Y/edit?usp=sharing)
+[Click here for full list of Isthmia terms.](https://docs.google.com/spreadsheets/d/1VdOipeBvhOLRHo69wfv-vMAhpDqRbDEsdOyqmxpOm8Y/edit#gid=0)
 
 ##Artifact - Structure Period
 **Data Type:** Multi-list [dcterms:temporal]
