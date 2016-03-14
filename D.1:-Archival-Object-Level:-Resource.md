@@ -88,78 +88,94 @@ Isthmia choices: Photographer | Director | Assistant Director | Field Director |
 **Comments:** Recommended best practice is to use an encoding scheme, such as the W3CDTF profile of ISO 8601 [W3CDTF]
 
 ##Latest Date
-**Data Type:** 
+**Data Type:** Date [dcterms:created]
 
-**Definition:** 
+**Definition:** Latest date for the creation of an original archival document that has been digitized, expressed in yyyy/mm/dd format.
 
-**Comments:** 
+**Comments:** This is used for archival documents created during a span of time, for example field notebooks.
 
 ##Dimensions
-**Data Type:** 
+**Data Type:** Multi-text [dcterms:extent]
 
-**Definition:** 
+**Definition:** Measured size of an original archival document that has been digitized.
 
-**Comments:** 
+**Comments:** For Isthmia: Measurements for photographs, slides, negatives, maps and books are in meters written as whole numbers or decimal fractions to the nearest millimeter.
+
+Required format: Type of measurement: numerical value unit of measurement
+
+_For example:_
+
+_Length: 0.279 m_
+
+_Width: 0.216 m_
+
+Document project specific guidelines for recording information in this field.
+
+For recommendations to standardize and document approach to this field, click [here.](https://docs.google.com/do cument/d/1MYZkYRpIVnD_SVCgFvuHsu1Df- RPziPdHs5Ufzqs9F8/edit? usp=sharing)
 
 ##Language
-**Data Type:** 
+**Data Type:** Multi-list [dcterms:language]
 
-**Definition:** 
+**Definition:** Language(s) of the resource itself.
 
-**Comments:** 
+**Comments:** Recommended best practice is to use a controlled vocabulary.
+
+Isthmia choices: English | Greek...
+
+[Click here for full list of Isthmia terms.](https://docs.google.com/a/ msu.edu/spreadsheets/d/1 VdOipeBvhOLRHo69wfv- vMAhpDqRbDEsdOyqmxp Om8Y/edit?usp=sharing)
 
 ##Description
-**Data Type:** 
+**Data Type:** Text [dcterms:description]
 
-**Definition:** 
-
-**Comments:** 
+**Definition:** Characteristics of an original archival document that has been digitized.
 
 ##Pages
-**Data Type:** 
+**Data Type:** Text
 
-**Definition:** 
+**Definition:** Number of pages in the document or resource.
 
-**Comments:** 
+**Comments:** Use numeric expression only.
+
+Use for all resources in repository including documents, images, maps, and photographs.
 
 ##Condition
-**Data Type:** 
+**Data Type:** List
 
-**Definition:** 
+**Definition:** Description of current physical state of original archival document that has been digitized.
 
-**Comments:** 
+**Comments:** Choices: Good | Fair | Poor...
+
+[Click here for full list of Isthmia terms.](https://docs.google.com/a/ msu.edu/spreadsheets/d/1 VdOipeBvhOLRHo69wfv- vMAhpDqRbDEsdOyqmxp Om8Y/edit?usp=sharing)
 
 ##Rights
-**Data Type:** 
+**Data Type:** Text [dcterms:rights]
 
-**Definition:** 
-
-**Comments:** 
+**Definition:** Information about rights held in and over the resource.
 
 ##Rights Holder
-**Data Type:** 
+**Data Type:** Multi-list [dcterms:rightsHolder]
 
-**Definition:** 
-
-**Comments:** 
+**Definition:** Person or organization owning or managing rights over the resource.
 
 ##Access Level
-**Data Type:** 
+**Data Type:** List
 
-**Definition:** 
+**Definition:** Determines who can access content in the record (metadata only or also the digital file?). To restrict access until contributor is ready to publish.
 
-**Comments:** 
+**Comments:** Define local controlled vocabulary for each project.
+
+Isthmia choices: Closed | Metadata | Metadata and digital file...
+
+[Click here for full list of Isthmia terms.](https://docs.google.com/a/ msu.edu/spreadsheets/d/1 VdOipeBvhOLRHo69wfv- vMAhpDqRbDEsdOyqmxp Om8Y/edit?usp=sharing)
 
 ##Repository
-**Data Type:** 
+**Data Type:** List [dcterms:source]
 
-**Definition:** 
+**Definition:** The name of the repository that is currently responsible for the resource including general institutional address (state/region, country).
 
-**Comments:** 
+**Comments:** Repeat info in this field in the PROJECT.Records Archive field.
 
 ##Accession Number
-**Data Type:** 
+**Data Type:** Text [dcterms:source]
 
-**Definition:** 
-
-**Comments:** 
+**Definition:** Any unique identifiers assigned to an original archival document that has been digitized by the current or last known repository.
