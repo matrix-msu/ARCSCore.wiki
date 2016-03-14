@@ -2,7 +2,7 @@ Information about the period of time (season/campaign) during which archaeologic
 
 These fields should be defined as completely as possible at the time of the initial setup of ARCS for a project, but updates to these records will be possible whenever relevant metadata comes to light.
 
-_SEASON dcterms:isPartOf PROJECT
+_SEASON dcterms:isPartOf PROJECT_
 
 SEASON dcterms:hasPart EXCAVATION - SURVEY 
 
