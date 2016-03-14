@@ -1,7 +1,7 @@
-Information about the overarching archaeological enterprise, including data that define the
-project in the modern era and the project location in antiquity.
+**Information about the overarching archaeological enterprise, including data that define the
+project in the modern era and the project location in antiquity.**
 
-Define these fields as completely as possible at the time of the initial setup of ARCS for a project, but any relevant metadata omitted at this point can be entered for an individual resource and used to supplement/edit a field at a later time.
+_Define these fields as completely as possible at the time of the initial setup of ARCS for a project, but any relevant metadata omitted at this point can be entered for an individual resource and used to supplement/edit a field at a later time._
 
 PROJECT dcterms:hasPart SEASON
 
