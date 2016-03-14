@@ -12,42 +12,154 @@ _RESOURCE dcterms:hasPart PAGES_
 
 [Link to the versioned cvs page for this metadata level](https://github.com/matrix-msu/ARCSCore/blob/master/ARCS_4_ResourceSchema.csv)
 
-Excavation - Survey Associator
+##Excavation - Survey Associator
+**Data Type:** Associator
 
-Season Associator
+**Definition:** KORA identifier for the Excavation - Survey record that describes the field data collection unit when the archival object described in this Resource record was found.
 
-Resource Identifier
+##Season Associator
+**Data Type:** Associator
 
-Type
+**Definition:** KORA identifier for the Season record that describes the period of time (season/campaign) when the archival object described in this Resource record was found.
 
-Title
+**Comments:**  Only use for Resources like surface finds that are not tied to an Excavation - Survey.
+ 
+##Resource Identifier
+**Data Type:** Text [dcterms:identifier]
 
-Sub-title
+**Definition:** Unambiguous reference to a resource within a given context.
 
-Creator
+**Comments:** For Isthmia: resource dependent code that uniquely identifies an artifact or archival document.
 
-Creator Role
+This code will be repeated in PAGES and SUBJECT OF OBSERVATION records.
 
-Earliest Date
+For more information about the coding structure at Isthmia, consult the lengthy explanation [here.](https://docs.google.com/do cument/d/18W- KmLBZolxaQ3_j9DV5TJB oraFCL8qFDGZ6kr1MBiM/ edit?usp=sharing)
 
-Latest Date
+##Type
+**Data Type:** List [dcterms:format]
 
-Dimensions
+**Definition:** Classification of an original archival document that has been digitized (e.g. drawing, photograph, report, etc.).
 
-Language
+**Comments:** Define local controlled vocabulary for each project.
 
-Description
+Isthmia choices: Notebook | Inventory card | Photograph | Plan or elevation | Drawing | Report | Photographic Negative...
 
-Pages
+[Click here for full list of Isthmia terms.](https://docs.google.com/a/ msu.edu/spreadsheets/d/1 VdOipeBvhOLRHo69wfv- vMAhpDqRbDEsdOyqmxp Om8Y/edit?usp=sharing)
 
-Condition
+##Title
+**Data Type:** Text [dcterms:title]
 
-Rights
+**Definition:** Titles, identifying phrases, or names given to an original archival document that has been digitized.
 
-Rights Holder
+**Comments:** Use only for titled pieces. ARCS will NOT use an invented or created title for untitled resources.
 
-Access Level
+##Sub-title
+**Data Type:** Text [dcterms:alternative]
 
-Repository
+**Definition:** Subordinate title that provides additional information about the contents of original archival document that has been digitized.
 
-Accession Number
+##Creator
+**Data Type:** Multi-list [dcterms:creator]
+
+**Definition:** Name or other unique identification of a known person or persons who created an original archival document that has been digitized.
+
+**Comments:** Develop and maintain a project-specific list of standardized name or use resources like ORCID or FOAF for registries or dictionaries of consistent and unique names.
+
+##Creator Role
+**Data Type:** Multi-list
+
+**Definition:** Part played by resource creator.
+
+**Comments:** Define local controlled vocabulary for each project.
+
+Role must be ordered appropriately to correspond with person identified in "Creator" field.
+
+If the same Creator played more than one role (i.e. a Photographer who was also a Student Volunteer), record the name of the person twice in the Creator field and make sure both Creator Role terms are included in this field and ordered to correctly align with the appropriate person identified in Creator.
+
+Isthmia choices: Photographer | Director | Assistant Director | Field Director | Archivist | Conservator | Architect | Trench Supervisor | Excavator ...
+
+[Click here for full list of Isthmia terms.](https://docs.google.com/a/ msu.edu/spreadsheets/d/1 VdOipeBvhOLRHo69wfv- vMAhpDqRbDEsdOyqmxp Om8Y/edit?usp=sharing)
+
+##Earliest Date
+**Data Type:** Date [dcterms:created]
+
+**Definition:** Earliest production date of an original archival document that has been digitized, expressed in yyyy/mm/dd format.
+
+**Comments:** Recommended best practice is to use an encoding scheme, such as the W3CDTF profile of ISO 8601 [W3CDTF]
+
+##Latest Date
+**Data Type:** 
+
+**Definition:** 
+
+**Comments:** 
+
+##Dimensions
+**Data Type:** 
+
+**Definition:** 
+
+**Comments:** 
+
+##Language
+**Data Type:** 
+
+**Definition:** 
+
+**Comments:** 
+
+##Description
+**Data Type:** 
+
+**Definition:** 
+
+**Comments:** 
+
+##Pages
+**Data Type:** 
+
+**Definition:** 
+
+**Comments:** 
+
+##Condition
+**Data Type:** 
+
+**Definition:** 
+
+**Comments:** 
+
+##Rights
+**Data Type:** 
+
+**Definition:** 
+
+**Comments:** 
+
+##Rights Holder
+**Data Type:** 
+
+**Definition:** 
+
+**Comments:** 
+
+##Access Level
+**Data Type:** 
+
+**Definition:** 
+
+**Comments:** 
+
+##Repository
+**Data Type:** 
+
+**Definition:** 
+
+**Comments:** 
+
+##Accession Number
+**Data Type:** 
+
+**Definition:** 
+
+**Comments:** 
