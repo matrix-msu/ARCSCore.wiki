@@ -1,4 +1,4 @@
-Information about the period of time (season/campaign) during which archaeological research was conducted.
+Information about the **period of time (season/campaign)** during which archaeological research was conducted.
 
 These fields should be defined as completely as possible at the time of the initial setup of ARCS for a project, but updates to these records will be possible whenever relevant metadata comes to light.
 
