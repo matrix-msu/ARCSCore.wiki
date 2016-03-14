@@ -72,7 +72,7 @@ Identify the role(s) this contributor played during this season in the Contribut
 
 Isthmia choices: Photographer | Director | Assistant Director | Field Director | Archivist | Conservator | Architect | Trench Supervisor | Excavator | Student Volunteer
 
-[Click here for full list of Isthmia terms:](https://docs.google.com/a/ msu.edu/spreadsheets/d/1 VdOipeBvhOLRHo69wfv- vMAhpDqRbDEsdOyqmxp Om8Y/edit?usp=sharing)
+[Click here for full list of Isthmia terms:](https://docs.google.com/spreadsheets/d/1VdOipeBvhOLRHo69wfv-vMAhpDqRbDEsdOyqmxpOm8Y/edit#gid=805984711)
 
 ##Contributor/Contributor Role
 **Data Type:** List/Multi-list
