@@ -6,41 +6,165 @@ Data in SUBJECT OF OBSERVATION - Detailed fields are not directly the concern of
 
 _SUBJECT OF OBSERVATION - Detailed is included in SUBJECT OF OBSERVATION - General_
 
+[Link to the versioned cvs page for this metadata level](https://github.com/matrix-msu/ARCSCore/blob/master/ARCS_6_SubjectObservationSchema.csv)
 
 ##Artifact - Structure Title
+**Data Type:** Text
+
+**Definition:** Titles, identifying phrases, or names given to an artifact or structure.
 
 ##Artifact - Structure Current Location
+**Data Type:** List
+
+**Definition:** The geographic location of the repository that is currently responsible for the artifact or structure.
+
+**Comments:** For Isthmia: Use Pleiades
 
 ##Artifact - Structure Repository
+**Data Type:** List
+
+**Definition:** The name of the repository that is currently responsible for the artifact or structure.
+
+**Comments:** Repeat data in this field in the PROJECT.Records Archive field.
 
 ##Artifact - Structure Repository Accession Number
+**Data Type:** Text
+
+**Definition:** Any unique identifiers assigned to an artifact or structure by the current or last known repository
 
 ##Artifact - Structure Creator
+**Data Type:** Multi-list
+
+**Definition:** Name or other unique identification of a known creator of the artifact or structure.
 
 ##Artifact - Structure Creator Role
+**Data Type:** Multi-list
+
+**Definition:** Part played by artifact or structure creator.
 
 ##Artifact - Structure Dimensions
+**Data Type:** Multi-text
+
+**Definition:** Measured size or scale of the artifact or structure.
+
+**Comments:** Document project specific guidelines for recording information in this field.
+
+For recommendations to standardize and document approach to this field, click [here.](https://docs.google.com/do cument/d/1MYZkYRpIVnD_ SVCgFvuHsu1Df- RPziPdHs5Ufzqs9F8/edit?u sp=sharing)
+
+For Isthmia: Measurements for walls, coins, pottery, and other artifacts and structures are in meters written as whole numbers or decimal fractions to the nearest millimeter.
+
+Required format:
+
+type of measurement: numerical value unit of measurement
+
+For example:
+
+_Height: 0.280 m_
+
+_Width: 0.216 m_
+
+_Thickness: 0.123 m_
+
+Indicate "maximum preserved" after a pipe for artifacts and structures that are measured but are broken and have incomplete dimensions. 
+
+For example:
+
+_Height: 4.813 m | maximum preserved_
+
+_Width: 2.405 m_
+
+Valuable dimensions: length, width, height, thickness, interior diameter, exterior diameter
 
 ##Artifact - Structure Geolocation
+**Data Type:** Multi-text
+
+**Definition:** Coordinate pair(s) (latitude and longitude) that establishes a general location of project.
+
+**Comments:** Formatting: Latitude,Longitude 
+
+For example: _41.255678,13.435335_
+
+Use [this site](http://www.latlong.net/) for latitude and longitude coordinates.
+
+N.B. There is no space between the coordinate pair -- only a comma.
 
 ##Artifact - Structure Excavation Unit
+**Data Type:** Multi-list
+
+**Definition:** Pre-declared unit of excavated soil, known by a systematically assigned unique identifier.
+
+**Comments:** Define local controlled list used by individual project.
+
+Will not use this field for Isthmia as it is included in SURVEY - EXCAVATION.Name.
 
 ##Artifact - Structure Location
+**Data Type:** Multi-list
+
+**Definition:** Project-specific name for the place where an artifact / structure was first discovered.
+
+**Comments:** Define local controlled list used by individual project.
+
+Isthmia choices: Architecture | Bones ...
+
+[Click here for full list of Isthmia terms.](https://docs.google.com/a/ msu.edu/spreadsheets/d/1 VdOipeBvhOLRHo69wfv- vMAhpDqRbDEsdOyqmxp Om8Y/edit?usp=sharing)
 
 ##Artifact - Structure Description
+**Data Type:** Text
+
+**Definition:** General characteristics of an artifact or structure.
 
 ##Artifact - Structure Condition
+**Data Type:** Multi-list
+
+**Definition:** Description of current physical state of artifact or structure.
+
+**Comments:** Isthmia choices: Burned | Fragmentary ...
+
+[Click here for full list of Isthmia terms.](https://docs.google.com/a/ msu.edu/spreadsheets/d/1 VdOipeBvhOLRHo69wfv- vMAhpDqRbDEsdOyqmxp Om8Y/edit?usp=sharing)
 
 ##Artifact - Structure Inscription
+**Data Type:** Text
+
+**Definition:** Lettering marked on artifact, especially for documentation or commemoration.
 
 ##Artifact - Structure Munsell Color Number
+**Data Type:** Text
+
+**Definition:** Index number for artifact or structure color.
+
+**Comments:** Use [this site](http://munsell.com/color- blog/category/color- matching-standards/) for Munsell Color Standard.
 
 ##Artifact - Structure Date
+**Data Type:** Date
+
+**Definition:** Production date of object. 
+
+**Comments:** Only to be used when a specific date is known. Otherwise, Terminus ante and post quem should be used.
 
 ##Artifact - Structure Subject
+**Data Type:** Multi-list
+
+**Definition:** General term(s) that identity the content or topic of a work of art; it is what is depicted in and by a work of art. It can also identify the function of an artifact or structure (architecture) that does not have narrative content.
+
+**Comments:** Define or identify controlled vocabulary for each project.
+
+[Adapted definition from Categories for the Description of Works of Art](http://www.getty.edu/resea rch/publications/electronic_ publications/cdwa/18subjec t.html#general)
 
 ##Artifact - Structure Origin
+**Data Type:** List
+
+**Definition:** Original production location of artifact or structure.
+
+**Comments:** For Isthmia: Use Pleiades
 
 ##Artifact - Structure Comparanda
+**Data Type:** Text
+
+**Definition:** Published examples of other artifacts or structures that are similar in type or style.
+
+**Comments:** For Isthmia: Use URL/URI from World Cat
 
 ##Artifact - Structure Archaeological Context
+**Data Type:** Text
+
+**Definition:** Three dimensional position of find, and its relationship to other elements in the site's archaeological record.
