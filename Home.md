@@ -4,3 +4,4 @@ The Archaeological Resource Cataloging System (ARCS) is modeled on the ArchaeoCo
 In the ARCS interface, users will typically interact with fields D:1-D:20 and D:34-D:44. For best results, it is recommended that fields on the PROJECT LEVEL A:1-A:20, SEASON LEVEL B:1- B:14 and the EXCAVATION - SURVEY LEVEL C:1-C:11 should be defined at the time the ARCS system is created for a specific project.
 
 ** WAITING FOR GOOGLE DOCS ACCESS TO GRAB CORRECT TEXT; WILL UPDATE ONCE I GET GOOGLE DOCS ACCESS **
+** IT ALSO LOOKS LIKE GITHUB REQUIRES ALL WIKIS TO INCLUDE A PAGE LABELED "HOME." TRIED CHANGING THIS TO "INTRODUCTION" AS REQUESTED BUT IT ENDED CREATING A SECOND INTRO PAGE AND MAINTAINING HOME PAGE TOO. FOR NOW JUST LEAVING HOME AS THE INTRO PAGE. **
