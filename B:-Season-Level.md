@@ -4,6 +4,12 @@ _These fields should be defined as completely as possible at the time of the ini
 
 SEASON dcterms:isPartOf PROJECT
 
+SEASON dcterms:hasPart EXCAVATION - SURVEY 
+
+Or sometimes...
+
+SEASON dcterms:hasPart RESOURCE
+
 [Link to the versioned cvs page for this metadata level](https://github.com/matrix-msu/ARCSCore/blob/master/ARCS_2_SeasonSchema.csv)
 
 ##Project Associator
