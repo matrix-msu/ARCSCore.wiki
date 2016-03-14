@@ -1,6 +1,6 @@
 Information about **1 archival object** (document, map, photograph, etc.) created during the archaeological field research process.
 
-Subject of Observation records (see below) linked or associated to a record in this scheme will define the topic or subject of the original document.
+Subject of Observation records linked or associated to a record in this scheme will define the topic or subject of the original document.
 
 _RESOURCE dcterm:isPartOf EXCAVATION - SURVEY_
 
