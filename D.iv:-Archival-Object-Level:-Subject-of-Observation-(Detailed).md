@@ -106,7 +106,7 @@ Will not use this field for Isthmia as it is included in SURVEY - EXCAVATION.Nam
 
 Isthmia choices: Architecture | Bones ...
 
-[Click here for full list of Isthmia terms.](https://docs.google.com/a/ msu.edu/spreadsheets/d/1 VdOipeBvhOLRHo69wfv- vMAhpDqRbDEsdOyqmxp Om8Y/edit?usp=sharing)
+[Click here for full list of Isthmia terms.](https://docs.google.com/spreadsheets/d/1VdOipeBvhOLRHo69wfv-vMAhpDqRbDEsdOyqmxpOm8Y/edit#gid=0)
 
 ##Artifact - Structure Description
 **Data Type:** Text
@@ -120,7 +120,7 @@ Isthmia choices: Architecture | Bones ...
 
 **Comments:** Isthmia choices: Burned | Fragmentary ...
 
-[Click here for full list of Isthmia terms.](https://docs.google.com/a/ msu.edu/spreadsheets/d/1 VdOipeBvhOLRHo69wfv- vMAhpDqRbDEsdOyqmxp Om8Y/edit?usp=sharing)
+[Click here for full list of Isthmia terms.](https://docs.google.com/spreadsheets/d/1VdOipeBvhOLRHo69wfv-vMAhpDqRbDEsdOyqmxpOm8Y/edit#gid=0)
 
 ##Artifact - Structure Inscription
 **Data Type:** Text
