@@ -31,7 +31,7 @@ For Isthmia: YY-XXX-NN where YY is 2-digit code for year of excavation, XXX is 2
 
 Isthmia choices: Trench | Survey | Study ...
 
-[Click here for full list of Isthmia terms.](https://docs.google.com/a/ msu.edu/spreadsheets/d/1 VdOipeBvhOLRHo69wfv- vMAhpDqRbDEsdOyqmxp Om8Y/edit?usp=sharing)
+[Click here for full list of Isthmia terms.](https://docs.google.com/spreadsheets/d/1VdOipeBvhOLRHo69wfv-vMAhpDqRbDEsdOyqmxpOm8Y/edit#gid=1348179400)
 
 ##Supervisor
 **Data Type:** Multi-list
