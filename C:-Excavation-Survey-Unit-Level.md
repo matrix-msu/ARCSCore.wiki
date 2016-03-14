@@ -1,10 +1,10 @@
 Information about 1 **field data collection unit** when archaeological research was conducted.
 
-_These fields should be defined as completely as possible at the time of the initial setup of ARCS for a project, updates to these records will be possible whenever relevant metadata comes to light._
+These fields should be defined as completely as possible at the time of the initial setup of ARCS for a project, updates to these records will be possible whenever relevant metadata comes to light.
 
-EXCAVATION - SURVEY dcterm:isPartOf SEASON
+_EXCAVATION - SURVEY dcterm:isPartOf SEASON_
 
-EXCAVATION - SURVEY dcterms:hasPart RESOURCE
+_EXCAVATION - SURVEY dcterms:hasPart RESOURCE_
 
 [Link to the versioned cvs page for this metadata level](https://github.com/matrix-msu/ARCSCore/blob/master/ARCS_3_Excavation-SurveySchema.csv)
 
