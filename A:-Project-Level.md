@@ -3,8 +3,9 @@ project in the modern era and the project location in antiquity.
 
 [Link to the versioned cvs page for this metadata level](https://github.com/matrix-msu/ARCSCore/blob/master/ARCS_1_ProjectSchema.csv#L1)
 
-# Name
+## Name
 Data Type: Text
+
 Definition: Titles, identifying phrases, or names given to an archaeological space.
 
 # Country
