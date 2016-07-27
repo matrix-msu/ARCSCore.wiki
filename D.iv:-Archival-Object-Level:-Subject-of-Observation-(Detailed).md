@@ -18,7 +18,7 @@ _SUBJECT OF OBSERVATION - Detailed is included in SUBJECT OF OBSERVATION - Gener
 
 **Definition:** The geographic location of the repository that is currently responsible for the artifact or structure.
 
-**Comments:** For Isthmia: Use Pleiades
+**Comments:** For Isthmia: Use Pleiades for: "The Ohio State University Excavations at Isthmia Archives"
 
 ##Artifact - Structure Repository
 **Data Type:** List
