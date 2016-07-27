@@ -65,15 +65,25 @@ _Width: 0.216 m_
 
 _Thickness: 0.123 m_
 
-Indicate "maximum preserved" after a pipe for artifacts and structures that are measured but are broken and have incomplete dimensions. 
+Indicate "maximum preserved" parenthetically after unit of measurement for artifacts and structures that are measured but are broken and have incomplete dimensions (see examples). 
 
-For example:
+Use pipe “ | “(SpacePipeSpace) between dimensions (see examples).
 
-_Height: 4.813 m | maximum preserved_
+Examples:
+height: 0.052 m | diameter at rim: 0.162 m
+height: 0.223 m | diameter: 0.147 m
+height: 0.054 m | width: 0.035 m | thickness: 0.005-0.007 m
+height: 4.813 m (maximum preserved) | width: 2.405 m
+based on conversation below)
 
-_Width: 2.405 m_
-
-Valuable dimensions: length, width, height, thickness, interior diameter, exterior diameter
+Valuable dimensions:
+length
+width
+height
+thickness
+interior diameter
+exterior diameter
+percent of diameter preserved
 
 ##Artifact - Structure Geolocation
 **Data Type:** Multi-text
