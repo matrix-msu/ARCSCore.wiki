@@ -122,3 +122,12 @@ Private = Do not display name
 **Definition:** Information about rights management; may include copyright and other intellectual property statements required for use regarding the resource and/or its associated electronic file.
 
 **Comments:** For Isthmia, use the following CC license: Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+
+##Orphan
+**Data Type:** List [not DC]
+
+**Definition:** Used during batch upload of image files to indicate that the Pages record is not associated or linked to the appropriate Resource record.
+
+**Comments:** TRUE=Not Associated to Resource record
+
+FALSE=Associated to appropriate Resource record
