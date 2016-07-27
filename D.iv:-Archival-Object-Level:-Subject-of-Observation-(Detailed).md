@@ -178,3 +178,8 @@ Isthmia choices: Architecture | Bones ...
 **Data Type:** Text
 
 **Definition:** Three dimensional position of find, and its relationship to other elements in the site's archaeological record.
+
+##Artifact - Structure Shelving Location
+**Data Type:** Text
+
+**Definition:** Shelfmark or other shelving designation that indicates the location where the physical artifact/structure is available (on a shelf or in cabinet, for example).
