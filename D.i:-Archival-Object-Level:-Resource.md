@@ -129,6 +129,13 @@ Isthmia choices: English | Greek...
 
 **Definition:** Characteristics of an original archival document that has been digitized.
 
+##Transcription
+**Date Type:** Text [not DC]
+
+**Definition:** Typed representation of words written in and/or on the document or resource.  
+
+**Comments:** Will not display on the frontend
+
 ##Pages
 **Data Type:** Text
 
