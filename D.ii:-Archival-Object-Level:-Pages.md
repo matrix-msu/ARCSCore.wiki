@@ -120,3 +120,5 @@ Private = Do not display name
 **Data Type:** Multi-list [dcterms:rights]
 
 **Definition:** Information about rights management; may include copyright and other intellectual property statements required for use regarding the resource and/or its associated electronic file.
+
+**Comments:** For Isthmia, use the following CC license: Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
