@@ -207,3 +207,19 @@ Isthmia choices: Closed | Metadata | Metadata and digital file...
 **Comments:** TRUE = Not associated to Excavation - Survey or Season record 
 
 FALSE = Associated to appropriate Excavation - Survey or Season record
+
+##Excavation - Survey Name
+**Data Type:** Text
+
+**Definition:** Includes the name given to the excavation or survey exactly as it is recorded in the Name field in the Excavation - Survey scheme. This will create a link between this Resource record and the appropriate Excavation - Survey record it belongs to.
+
+**Comments:** This is redundant data for batch upload of records.
+
+##Season Title
+**Data Type:** Text
+
+**Definition:** Includes the name given to the season exactly as it is recorded in the Title field in the Season scheme. This will create a link between this Resource record and the appropriate Season record it belongs to.
+
+**Comments:** This is redundant data for batch upload of records.
+
+Only use for a Resource like surface finds that are not tied to an Excavation - Survey.
