@@ -100,3 +100,12 @@ Isthmia choices: Chiseled | Drafted | Fired | Flaked ...
 **Data Type:** Date
 
 **Definition:** Date(s) after which an artifact or structure could not have been produced.
+
+##Orphan
+**Data Type:** List
+
+**Definition:** Indicates that the Subject of Observation record is not associated or linked to the appropriate Resource record.
+
+**Comments:** TRUE = Not associated to Resource record 
+
+FALSE=Associated to appropriate Resource record
