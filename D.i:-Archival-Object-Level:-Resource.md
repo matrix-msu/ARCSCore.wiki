@@ -175,6 +175,13 @@ Isthmia choices: Closed | Metadata | Metadata and digital file...
 
 [Click here for full list of Isthmia terms.](https://docs.google.com/spreadsheets/d/1VdOipeBvhOLRHo69wfv-vMAhpDqRbDEsdOyqmxpOm8Y/edit#gid=956026279)
 
+##Permissions
+**Data Type:** List
+
+**Definition:** Specifies the type of users who can access this Resource record. 
+
+**Comments:** Choices: Public, Member, Owner
+
 ##Repository
 **Data Type:** List [dcterms:source]
 
