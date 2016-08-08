@@ -186,3 +186,17 @@ Isthmia choices: Closed | Metadata | Metadata and digital file...
 **Data Type:** Text [dcterms:source]
 
 **Definition:** Any unique identifiers assigned to an original archival document that has been digitized by the current or last known repository.
+
+##Owner
+**Data Type:** Text
+
+**Definition:** Information about the person or people who have ownership rights over the record and related metadata and digital files.
+
+##Orphan
+**Data Type:** List
+
+**Definition:** Indicates that the Resource record is not associated or linked to the appropriate Excavation - Survey or Season record. 
+
+**Comments:** TRUE = Not associated to Excavation - Survey or Season record 
+
+FALSE = Associated to appropriate Excavation - Survey or Season record
