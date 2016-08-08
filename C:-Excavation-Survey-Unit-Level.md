@@ -76,3 +76,19 @@ Isthmia choices: Trench | Survey | Study ...
 **Data Type:** Text
 
 **Definition:** Concise narrative description of anthropogenic alterations to the excavation / survey unit.
+
+##Orphan
+**Data Type:** List
+
+**Definition:** Indicates that the Excavation - Survey record is not associated or linked to the appropriate Season record. 
+
+**Comments:** TRUE = Not associated to Season record 
+
+FALSE = Associated to appropriate Season record
+
+##Season Title
+**Data Type:** Text
+
+**Definition:** Includes the name given to the season exactly as it is recorded in the Title field in the Season scheme. This will create a link between this Excavation - Survey record and the appropriate Season record it belongs to.
+
+**Comments:** This is redundant data for batch upload of records.
