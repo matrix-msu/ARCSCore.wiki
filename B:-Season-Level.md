@@ -105,3 +105,19 @@ Isthmia choices: Photographer | Director | Assistant Director | Field Director |
 **Data Type:** Text
 
 **Definition:** Concise narrative outlining the season, its goals, duration, outputs, etc.
+
+##Orphan
+**Data Type:** List
+
+**Definition:** Indicates that the Season record is not associated or linked to the appropriate Project record.
+
+**Comments:** TRUE = Not associated to Project record
+
+FALSE = Associated to appropriate Project record
+
+##Project Name
+**Data Type:** Text
+
+**Definition:** Includes the name given to the project exactly as it is recorded in the Name field in the Project scheme. This will create a link between this Season record and the appropriate Project record it belongs to.
+
+**Comments:** This is redundant data for batch upload of records.
