@@ -183,3 +183,10 @@ Isthmia choices: Architecture | Bones ...
 **Data Type:** Text
 
 **Definition:** Shelfmark or other shelving designation that indicates the location where the physical artifact/structure is available (on a shelf or in cabinet, for example).
+
+##Page Identifier
+**Data Type:** Text
+
+**Definition:** Includes the unique identifier given to the scanned page exactly as recorded in the Page Identifier field in the Pages scheme. This will create a link between this Subject of Observation record and the appropriate Pages record it describes.
+
+**Comments:** This is redundant data for batch upload of records.
