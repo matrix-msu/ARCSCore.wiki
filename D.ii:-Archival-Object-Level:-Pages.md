@@ -116,13 +116,6 @@ Private = Do not display name
 
 [Click here for full list of Isthmia terms.](https://docs.google.com/spreadsheets/d/1VdOipeBvhOLRHo69wfv-vMAhpDqRbDEsdOyqmxpOm8Y/edit#gid=1898732664)
 
-##Rights
-**Data Type:** Multi-list [dcterms:rights]
-
-**Definition:** Information about rights management; may include copyright and other intellectual property statements required for use regarding the resource and/or its associated electronic file.
-
-**Comments:** For Isthmia, use the following CC license: Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
-
 ##Orphan
 **Data Type:** List [not DC]
 
