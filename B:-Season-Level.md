@@ -57,11 +57,15 @@ Isthmia choices: Survey | Excavation | Study
 ##Contributor
 **Data Type:** List
 
-**Definition:** Person(s) who participated in the project during this particular season.
+**Definition:** Person who participated in the project during this particular season.
 
-**Comments:** Develop and maintain a project-specific list of standardized name or use resources like ORCID or FOAF for registries or dictionaries of consistent and unique names. 
+**Comments:** Develop and maintain a project-specific list of standardized name or use resources like ORCID or FOAF for registries or dictionaries of consistent and unique names.
 
-Identify the role(s) this contributor played during this season in the Contributor Role field. Add additional Contributor and Contributor Role field pairs for more than 1 Contributor.
+Identify the role(s) this contributor played during this season in the Contributor Role field.
+
+Add additional Contributor and Contributor Role field pairs for more than 1 Contributor.
+
+List only 1 name in this field. Use Contributor 2, Contributor 3… for other people who contributed to the Season.
 
 ##Contributor Role
 **Data Type:** Multi-list
@@ -70,7 +74,7 @@ Identify the role(s) this contributor played during this season in the Contribut
 
 **Comments:** Define local controlled vocabulary for each project. 
 
-Isthmia choices: Photographer | Director | Assistant Director | Field Director | Archivist | Conservator | Architect | Trench Supervisor | Excavator | Student Volunteer
+Isthmia choices: Photographer | Assistant Director | Field Director | Archivist | Conservator | Architect | Trench Supervisor | Excavator | Student Volunteer
 
 [Click here for full list of Isthmia terms:](https://docs.google.com/spreadsheets/d/1VdOipeBvhOLRHo69wfv-vMAhpDqRbDEsdOyqmxpOm8Y/edit#gid=805984711)
 
