@@ -157,30 +157,38 @@ Use for all resources in repository including documents, images, maps, and photo
 ##Rights
 **Data Type:** Text [dcterms:rights]
 
-**Definition:** Information about rights held in and over the resource.
+**Definition:** Information about rights management; may include copyright and other intellectual property statements required for use regarding the resource and/or its associated electronic file.
+
+**Comments:** For Isthmia use the following CC license:
+Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
 
 ##Rights Holder
 **Data Type:** Multi-list [dcterms:rightsHolder]
 
 **Definition:** Person or organization owning or managing rights over the resource.
 
-##Access Level
-**Data Type:** List
-
-**Definition:** Determines who can access content in the record (metadata only or also the digital file?). To restrict access until contributor is ready to publish.
-
-**Comments:** Define local controlled vocabulary for each project.
-
-Isthmia choices: Closed | Metadata | Metadata and digital file...
-
-[Click here for full list of Isthmia terms.](https://docs.google.com/spreadsheets/d/1VdOipeBvhOLRHo69wfv-vMAhpDqRbDEsdOyqmxpOm8Y/edit#gid=956026279)
-
 ##Permissions
 **Data Type:** List
 
 **Definition:** Specifies the type of users who can access this Resource record. 
 
-**Comments:** Choices: Public, Member, Owner
+**Comments:** Options: 
+Public [open web];
+Member [logged into ARCS];
+Special [designated by Admin; based on ARCS username]
+
+"Special" usernames are included in "Special Permissions" field of Resource record. ARCS Admin designates "Special Permission" users.
+
+[Click here for full list of Isthmia terms.](https://docs.google.com/a/msu.edu/spreadsheets/d/1VdOipeBvhOLRHo69wfv-vMAhpDqRbDEsdOyqmxpOm8Y/edit?usp=sharing)
+
+##Special User
+**Data Type:** Text
+
+**Definition:** Information about the person or people who have rights to access record and related metadata and digital files.
+
+**Comments:** ARCS Admin designates "Special Permission" users.
+
+Required Format: Username | Username. Use " | " (SpacePipeSpace) between Usernames.
 
 ##Repository
 **Data Type:** List [dcterms:source]
@@ -193,11 +201,6 @@ Isthmia choices: Closed | Metadata | Metadata and digital file...
 **Data Type:** Text [dcterms:source]
 
 **Definition:** Any unique identifiers assigned to an original archival document that has been digitized by the current or last known repository.
-
-##Owner
-**Data Type:** Text
-
-**Definition:** Information about the person or people who have ownership rights over the record and related metadata and digital files.
 
 ##Orphan
 **Data Type:** List
