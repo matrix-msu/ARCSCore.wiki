@@ -170,7 +170,7 @@ Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
 ##Permissions
 **Data Type:** List
 
-**Definition:** Specifies the type of users who can access this Resource record. 
+**Definition:** Defines record-viewing privileges; specifies the type of user who can access this Resource record. 
 
 **Comments:** Options: 
 Public [open web];
@@ -184,7 +184,7 @@ Special [designated by Admin; based on ARCS username]
 ##Special User
 **Data Type:** Text
 
-**Definition:** Information about the person or people who have rights to access record and related metadata and digital files.
+**Definition:** Information about the person or people who have rights to access/view record and related metadata and digital files.
 
 **Comments:** ARCS Admin designates "Special Permission" users.
 
