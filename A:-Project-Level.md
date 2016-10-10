@@ -113,6 +113,8 @@ N.B. There is no space between the coordinate pair -- only a comma.
 
 **Comments:** Figure out useful controlled vocabulary or define local vocabulary based on: Getty / Pleiades / Open Context.
 
+This field should be inclusive of data recorded in **RESOURCE > Archaeological Culture**.
+
 ##Description
 **Data Type:** Text
 
