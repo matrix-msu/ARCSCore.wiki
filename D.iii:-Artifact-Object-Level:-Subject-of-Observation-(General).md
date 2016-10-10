@@ -82,6 +82,18 @@ Isthmia choices: Chiseled | Drafted | Fired | Flaked ...
 
 [Click here for full list of Isthmia terms.](https://docs.google.com/spreadsheets/d/1VdOipeBvhOLRHo69wfv-vMAhpDqRbDEsdOyqmxpOm8Y/edit#gid=0)
 
+##Artifact - Structure Archaeological Culture
+
+**Date Type:** Multi-list
+
+**Definition:** Recognizable and recurring assemblage of artifacts from a specific time and place. Thought to constitute the material remains of a particular past human society or group.
+
+**Comments:** Figure out useful controlled vocabulary or define local vocabulary based on: Getty / Pleiades / Open Context
+
+Repeat data in this field in the **PROJECT > Archaeological Culture** field.
+
+This field will most often have a 1-to-1 pairing with a Period identified in **Artifact - Structure Period** field.
+
 ##Artifact - Structure Period
 **Data Type:** Multi-list [dcterms:temporal]
 
