@@ -8,7 +8,7 @@ _PROJECT dcterms:hasPart SEASON_
 [Link to the versioned cvs page for this metadata level](https://github.com/matrix-msu/ARCSCore/blob/master/ARCS_1_ProjectSchema.csv#L1)
 
 ##Name
-**Data Type:** Text Label: Name
+**Data Type:** Text | Label: Name
 
 **Definition:** Titles, identifying phrases, or names given to an archaeological space.
 
