@@ -181,53 +181,59 @@ This fixed ARCS controlled vocabulary cannot be changed.
 
 **Comments:** ARCS choices: 
 Public = open web
+
 Member = logged into ARCS
+
 Special = designated by Admin; based on ARCS username
 
 [Click here for full list of Isthmia terms.](https://docs.google.com/a/msu.edu/spreadsheets/d/1VdOipeBvhOLRHo69wfv-vMAhpDqRbDEsdOyqmxpOm8Y/edit?usp=sharing)
 
-##Special User
-**Data Type:** Text
+### Special User
+**Data Type:** Text | Label: None - not displayed
 
 **Definition:** Information about the person or people who have rights to access/view record and related metadata and digital files.
 
-**Comments:** ARCS Admin designates "Special Permission" users.
+ARCS Admin designates "Special Permission" users.
 
-Required Format: Username | Username. Use " | " (SpacePipeSpace) between Usernames.
+Required Format: Username | Username. Use delimiter " | " (SpacePipeSpace) between Usernames.
 
-##Repository
-**Data Type:** List [dcterms:source]
+### Repository
+**Data Type:** List [dcterms:source] | Label: Archive/Repository
 
 **Definition:** The name of the repository that is currently responsible for the resource including general institutional address (state/region, country).
 
 **Comments:** Repeat info in this field in the PROJECT.Records Archive field.
 
-##Accession Number
-**Data Type:** Text [dcterms:source]
+### Accession Number
+**Data Type:** Text [dcterms:source] | Label: Accession/Catalogue Number(s)
 
 **Definition:** Any unique identifiers assigned to an original archival document that has been digitized by the current or last known repository.
 
-##Orphan
-**Data Type:** List
+### Orphan
+**Data Type:** List | Label: None - not displayed
 
 **Definition:** Indicates that the Resource record is not associated or linked to the appropriate Excavation - Survey or Season record. 
 
-**Comments:** TRUE = Not associated to Excavation - Survey or Season record 
+This fixed ARCS controlled vocabulary cannot be changed.
+
+**Comments:** ARCS choices: 
+
+TRUE = Not associated to Excavation - Survey or Season record 
 
 FALSE = Associated to appropriate Excavation - Survey or Season record
 
-##Excavation - Survey Name
-**Data Type:** Text
+### Excavation - Survey Name
+**Data Type:** Text | Label: None - not displayed
 
 **Definition:** Includes the name given to the excavation or survey exactly as it is recorded in the Name field in the Excavation - Survey scheme. This will create a link between this Resource record and the appropriate Excavation - Survey record it belongs to.
 
-**Comments:** This is redundant data for batch upload of records.
+This is redundant data for batch upload of records.
 
-##Season Title
-**Data Type:** Text
+### Season Title
+**Data Type:** Text | Label: None - not displayed
 
 **Definition:** Includes the name given to the season exactly as it is recorded in the Title field in the Season scheme. This will create a link between this Resource record and the appropriate Season record it belongs to.
 
-**Comments:** This is redundant data for batch upload of records.
+This is redundant data for batch upload of records.
 
 Only use for a Resource like surface finds that are not tied to an Excavation - Survey.
