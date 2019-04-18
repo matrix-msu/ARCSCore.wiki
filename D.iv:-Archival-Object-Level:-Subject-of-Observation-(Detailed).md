@@ -8,48 +8,44 @@ _SUBJECT OF OBSERVATION - Detailed is included in SUBJECT OF OBSERVATION - Gener
 
 [Link to the versioned cvs page for this metadata level](https://github.com/matrix-msu/ARCSCore/blob/master/ARCS_6_SubjectObservationSchema.csv)
 
-##Artifact - Structure Title
-**Data Type:** Text
+### Artifact - Structure Title
+**Data Type:** Text | Label: Title of Artifact/Structure
 
 **Definition:** Titles, identifying phrases, or names given to an artifact or structure.
 
-##Artifact - Structure Current Location
-**Data Type:** List
+### Artifact - Structure Current Location
+**Data Type:** List | Label: Current Location of Artifact/Structure
 
 **Definition:** The geographic location of the repository that is currently responsible for the artifact or structure.
 
 **Comments:** For Isthmia: Use Pleiades for:  "The Ohio State University Excavations at Isthmia Archives” which is in Kyra Vrisi
 
-##Artifact - Structure Repository
-**Data Type:** List
+### Artifact - Structure Repository
+**Data Type:** List | Label: Storage Repository
 
 **Definition:** The name of the repository that is currently responsible for the artifact or structure.
 
 **Comments:** Repeat data in this field in the PROJECT.Records Archive field.
 
-##Artifact - Structure Repository Accession Number
-**Data Type:** Text
+### Artifact - Structure Repository Accession Number
+**Data Type:** Text | Label: Accession Number
 
 **Definition:** Any unique identifiers assigned to an artifact or structure by the current or last known repository
 
-##Artifact - Structure Creator
-**Data Type:** Multi-list
+### Artifact - Structure Creator
+**Data Type:** Multi-list | Label: Artifact/Structure Creator
 
 **Definition:** Name or other unique identification of a known creator of the artifact or structure.
 
-##Artifact - Structure Creator Role
-**Data Type:** Multi-list
+### Artifact - Structure Creator Role
+**Data Type:** Multi-list | Label: Creator Role
 
 **Definition:** Part played by artifact or structure creator.
 
-##Artifact - Structure Dimensions
-**Data Type:** Multi-text
+### Artifact - Structure Dimensions
+**Data Type:** Multi-text | Label: Artifact/Structure Dimensions
 
 **Definition:** Measured size or scale of the artifact or structure.
-
-**Comments:** Document project specific guidelines for recording information in this field.
-
-For recommendations to standardize and document approach to this field, click [here.](https://docs.google.com/do cument/d/1MYZkYRpIVnD_ SVCgFvuHsu1Df- RPziPdHs5Ufzqs9F8/edit?u sp=sharing)
 
 For Isthmia: Measurements for walls, coins, pottery, and other artifacts and structures are in meters written as whole numbers or decimal fractions to the nearest millimeter.
 
@@ -85,108 +81,118 @@ interior diameter
 exterior diameter
 percent of diameter preserved
 
-##Artifact - Structure Geolocation
-**Data Type:** Multi-text
+**Comments:** Document project specific guidelines for recording information in this field.
+
+For recommendations to standardize and document approach to this field, click [here.](https://docs.google.com/do cument/d/1MYZkYRpIVnD_ SVCgFvuHsu1Df- RPziPdHs5Ufzqs9F8/edit?u sp=sharing)
+
+### Artifact - Structure Geolocation
+**Data Type:** Multi-text | Label: Artifact/Structure Coordinates
 
 **Definition:** Coordinate pair(s) (latitude and longitude) that establishes a general location of project.
 
-**Comments:** Formatting: Latitude,Longitude 
+Formatting: Latitude,Longitude 
 
 For example: _41.255678,13.435335_
 
-Use [this site](http://www.latlong.net/) for latitude and longitude coordinates.
+**Comments:** Use [this site](http://www.latlong.net/) for latitude and longitude coordinates.
 
 N.B. There is no space between the coordinate pair -- only a comma.
 
-##Artifact - Structure Excavation Unit
-**Data Type:** Multi-list
+### Artifact - Structure Excavation Unit
+**Data Type:** Multi-list | Label: Artifact/Structure Excavation Unit*
 
 **Definition:** Pre-declared unit of excavated soil, known by a systematically assigned unique identifier.
 
-**Comments:** Define local controlled list used by individual project.
+Define local controlled list used by individual project.
 
-Will not use this field for Isthmia as it is included in SURVEY - EXCAVATION.Name.
+**Comments:** Isthmia does not use this field as it is included in SURVEY - EXCAVATION.Name.
 
-##Artifact - Structure Location
-**Data Type:** Multi-list
+### Artifact - Structure Location
+**Data Type:** Multi-list | Label: Project-specific Location*
 
 **Definition:** Project-specific name for the place where an artifact / structure was first discovered.
 
-**Comments:** Define local controlled list used by individual project.
+Define local controlled vocabulary used for each project.
 
-Isthmia choices: Architecture | Bones ...
+**Comments:** Isthmia choices: Decauville Graves | Early Stadium | East Field | Filis Area
 
 [Click here for full list of Isthmia terms.](https://docs.google.com/spreadsheets/d/1VdOipeBvhOLRHo69wfv-vMAhpDqRbDEsdOyqmxpOm8Y/edit#gid=0)
 
-##Artifact - Structure Description
-**Data Type:** Text
+### Artifact - Structure Description
+**Data Type:** Text | Label: Artifact/Structure Description
 
 **Definition:** General characteristics of an artifact or structure.
 
-##Artifact - Structure Condition
-**Data Type:** Multi-list
+### Artifact - Structure Condition
+**Data Type:** Multi-list | Label: Artifact/Structure Condition
 
 **Definition:** Description of current physical state of artifact or structure.
 
-**Comments:** Isthmia choices: Burned | Fragmentary ...
+Define local controlled vocabulary for each project.
+
+**Comments:** Isthmia choices: Burned | Fragmentary | Misfired | Vitrified | Whole ...
 
 [Click here for full list of Isthmia terms.](https://docs.google.com/spreadsheets/d/1VdOipeBvhOLRHo69wfv-vMAhpDqRbDEsdOyqmxpOm8Y/edit#gid=0)
 
-##Artifact - Structure Inscription
-**Data Type:** Text
+### Artifact - Structure Inscription
+**Data Type:** Text | Label: Inscribed Text*
 
 **Definition:** Lettering marked on artifact, especially for documentation or commemoration.
 
-##Artifact - Structure Munsell Color Number
-**Data Type:** Text
+### Artifact - Structure Munsell Color Number
+**Data Type:** Text | Label: Artifact/Structure Color(s)
 
 **Definition:** Index number for artifact or structure color.
 
 **Comments:** Use [this site](http://munsell.com/color- blog/category/color- matching-standards/) for Munsell Color Standard.
 
-##Artifact - Structure Date
-**Data Type:** Date
+### Artifact - Structure Date
+**Data Type:** Date | Label: Precise Date of Artifact/Structure
 
-**Definition:** Production date of object. 
+**Definition:** Production date of object; only to be used when a specific date is known. Otherwise, Terminus ante and post quem should be used.
 
-**Comments:** Only to be used when a specific date is known. Otherwise, Terminus ante and post quem should be used.
-
-##Artifact - Structure Subject
-**Data Type:** Multi-list
+### Artifact - Structure Subject
+**Data Type:** Multi-list | Label: Subject of Artifact/Structure
 
 **Definition:** General term(s) that identity the content or topic of a work of art; it is what is depicted in and by a work of art. It can also identify the function of an artifact or structure (architecture) that does not have narrative content.
 
-**Comments:** Define or identify controlled vocabulary for each project.
+Define or identify controlled vocabulary for each project.
 
-[Adapted definition from Categories for the Description of Works of Art](http://www.getty.edu/resea rch/publications/electronic_ publications/cdwa/18subjec t.html#general)
+**Comments:** ARCS recommends consulting the Getty's General Subject Terms in Categories for the Description of Works of Art (http://www.getty.edu/resea rch/publications/electronic_ publications/cdwa/18subjec t.html#general)
 
-##Artifact - Structure Origin
-**Data Type:** List
+Not used for Isthmia
+
+### Artifact - Structure Origin
+**Data Type:** List | Label: Point of Origin
 
 **Definition:** Original production location of artifact or structure.
 
-**Comments:** For Isthmia: Use Pleiades
+Define local controlled vocabulary for each project
 
-##Artifact - Structure Comparanda
-**Data Type:** Text
+**Comments:** Not used for Isthmia
+
+### Artifact - Structure Comparanda
+**Data Type:** Text | Label: Comparative Examples
 
 **Definition:** Published examples of other artifacts or structures that are similar in type or style.
 
-**Comments:** For Isthmia: Use URL/URI from World Cat
+**Comments:** ARCS recommends using a consistent approach to formatting this data for clarity. Also document data sources as Isthmia does below.
 
-##Artifact - Structure Archaeological Context
-**Data Type:** Text
+For Isthmia: Use URL/URI from World Cat
+
+### Artifact - Structure Archaeological Context
+**Data Type:** Text | Label: Archaeological Context
 
 **Definition:** Three dimensional position of find, and its relationship to other elements in the site's archaeological record.
 
-##Artifact - Structure Shelving Location
-**Data Type:** Text
+### Artifact - Structure Shelving Location
+**Data Type:** Text | Label: Location of repository
 
-**Definition:** Shelfmark or other shelving designation that indicates the location where the physical artifact/structure is available (on a shelf or in cabinet, for example).
+**Definition:** Shelf mark or other shelving designation that indicates the location where the physical artifact/structure is available (on a shelf or in cabinet, for example).
 
-##Page Identifier
-**Data Type:** Text
+### Page Identifier
+**Data Type:** Text | Label: None - not displaying
 
 **Definition:** Includes the unique identifier given to the scanned page exactly as recorded in the Page Identifier field in the Pages scheme. This will create a link between this Subject of Observation record and the appropriate Pages record it describes.
 
-**Comments:** This is redundant data for batch upload of records.
+This is redundant data for batch upload of records.
