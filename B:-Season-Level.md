@@ -31,6 +31,8 @@ This fixed ARCS controlled vocabulary cannot be changed.
 
 **Comments:** ARCS choices: Survey | Excavation | Study 
 
+[Click here for full list of Isthmia terms.](https://docs.google.com/spreadsheets/d/1VdOipeBvhOLRHo69wfv-vMAhpDqRbDEsdOyqmxpOm8Y/edit#gid=1348179400)
+
 ### Director
 **Data Type:** Multi-list | Label: Director(s)**
 
@@ -81,6 +83,8 @@ Add additional Contributor and Contributor Role field pairs for more than 1 Cont
 Define local controlled vocabulary for each project.
 
 **Comments:** Isthmia choices: Photographer | Assistant Director | Field Director | Archivist | Conservator | Architect | Trench Supervisor | Excavator | Student Volunteer… 
+
+[Click here for full list of Isthmia terms.](https://docs.google.com/spreadsheets/d/1VdOipeBvhOLRHo69wfv-vMAhpDqRbDEsdOyqmxpOm8Y/edit#gid=1348179400)
 
 ### Contributor/Contributor Role
 **Data Type:** List/Multi-list | Label: N/A
