@@ -1,183 +1,188 @@
 Information about **1 archival object** (document, map, photograph, etc.) created during the archaeological field research process.
 
-Subject of Observation records linked or associated to a record in this scheme will define the topic or subject of the original document.
+Subject of Observation records (see below) linked or associated to a record in this scheme will define the topic or subject of the original document.
 
-_RESOURCE dcterm:isPartOf EXCAVATION - SURVEY_
+_RESOURCE dcterm:isPartOf EXCAVATION - SURVEY
 
 _But sometimes_
 
-_RESOURCE dcterm:isPartOf SEASON (for surface finds)_
+_RESOURCE dcterm:isPartOf SEASON (for surface finds)
 
-_RESOURCE dcterms:hasPart PAGES_
+_RESOURCE dcterms:hasPart PAGES
 
 [Link to the versioned cvs page for this metadata level](https://github.com/matrix-msu/ARCSCore/blob/master/ARCS_4_ResourceSchema.csv)
 
-##Excavation - Survey Associator
-**Data Type:** Associator
+### Excavation - Survey Associator
+**Data Type:** Associator | Label: Study(s) when Resource was created
 
 **Definition:** KORA identifier for the Excavation - Survey record that describes the field data collection unit when the archival object described in this Resource record was found.
 
-##Season Associator
-**Data Type:** Associator
+### Season Associator
+**Data Type:** Associator | Label: Season(s) when Resource was created
 
 **Definition:** KORA identifier for the Season record that describes the period of time (season/campaign) when the archival object described in this Resource record was found.
 
-**Comments:**  Only use for Resources like surface finds that are not tied to an Excavation - Survey.
+Only use for Resources like surface finds that are not tied to an Excavation - Survey.
  
-##Resource Identifier
-**Data Type:** Text [dcterms:identifier]
+### Resource Identifier
+**Data Type:** Text [dcterms:identifier] | Label: Resource Identifier*
 
 **Definition:** Unambiguous reference to a resource within a given context.
 
-**Comments:** For Isthmia: resource dependent code that uniquely identifies an artifact or archival document.
+Define local coding structure for each project and use consistently.
 
-This code will be repeated in PAGES and SUBJECT OF OBSERVATION records.
+For Isthmia: resource dependent code that uniquely identifies an artifact or archival document.
 
-For more information about the coding structure at Isthmia, consult the lengthy explanation [here.](https://docs.google.com/do cument/d/18W- KmLBZolxaQ3_j9DV5TJB oraFCL8qFDGZ6kr1MBiM/ edit?usp=sharing)
+**Comments:** This code will be repeated in PAGES and SUBJECT OF OBSERVATION records.
 
-##Type
-**Data Type:** List [dcterms:format]
+See Isthmia's coding documentation: https://docs.google.com/document/d/18W- KmLBZolxaQ3_j9DV5TJB oraFCL8qFDGZ6kr1MBiM/ edit?usp=sharing
 
-**Definition:** Classification of an original archival document that has been digitized (e.g. drawing, photograph, report, etc.).
+### Type
+**Data Type:** List [dcterms:format] | Label: Resource Type*
 
-**Comments:** Define local controlled vocabulary for each project.
+**Definition:** Classification of an original archival document that has been digitized (e.g. drawing, photograph, report, etc.)
 
-Isthmia choices: Notebook | Inventory card | Photograph | Plan or elevation | Drawing | Report | Photographic Negative...
+Define local controlled vocabulary for each project.
+
+**Comments:** Isthmia choices: Notebook | Inventory card | Photograph | Plan or elevation | Drawing | Report | Photographic Negative...
 
 [Click here for full list of Isthmia terms.](https://docs.google.com/spreadsheets/d/1VdOipeBvhOLRHo69wfv-vMAhpDqRbDEsdOyqmxpOm8Y/edit#gid=956026279)
 
-##Title
-**Data Type:** Text [dcterms:title]
+### Title
+**Data Type:** Text [dcterms:title] | Label: Title*
 
 **Definition:** Titles, identifying phrases, or names given to an original archival document that has been digitized.
 
-**Comments:** Use only for titled pieces. ARCS will NOT use an invented or created title for untitled resources.
+Use only for titled pieces. ARCS will NOT use an invented or created title for untitled resources.
 
-##Sub-title
-**Data Type:** Text [dcterms:alternative]
+### Sub-title
+**Data Type:** Text [dcterms:alternative] | Label: Sub-title
 
 **Definition:** Subordinate title that provides additional information about the contents of original archival document that has been digitized.
 
-##Creator
-**Data Type:** Multi-list [dcterms:creator]
+### Creator
+**Data Type:** Multi-list [dcterms:creator] | Label: Author/Creator*
 
 **Definition:** Name or other unique identification of a known person or persons who created an original archival document that has been digitized.
 
-**Comments:** Develop and maintain a project-specific list of standardized name or use resources like ORCID or FOAF for registries or dictionaries of consistent and unique names.
+Define local controlled vocabulary for each project.
 
-##Creator Role
-**Data Type:** Multi-list
+**Comments:** Develop and maintain a project-specific list of standardized names or use resources like ORCID or FOAF for registries or dictionaries of consistent and unique names.
+
+### Creator Role
+**Data Type:** Multi-list | Label: Author/Creator Role
 
 **Definition:** Part played by resource creator.
 
-**Comments:** Define local controlled vocabulary for each project.
+Define local controlled vocabulary for each project.
 
 Role must be ordered appropriately to correspond with person identified in "Creator" field.
 
 If the same Creator played more than one role (i.e. a Photographer who was also a Student Volunteer), record the name of the person twice in the Creator field and make sure both Creator Role terms are included in this field and ordered to correctly align with the appropriate person identified in Creator.
 
-Isthmia choices: Photographer | Director | Assistant Director | Field Director | Archivist | Conservator | Architect | Trench Supervisor | Excavator ...
+**Comments:** Isthmia choices: Photographer | Director | Assistant Director | Field Director | Archivist | Conservator | Architect | Trench Supervisor | Excavator ...
 
 [Click here for full list of Isthmia terms.](https://docs.google.com/spreadsheets/d/1VdOipeBvhOLRHo69wfv-vMAhpDqRbDEsdOyqmxpOm8Y/edit#gid=956026279)
 
-##Earliest Date
-**Data Type:** Date [dcterms:created]
+### Earliest Date
+**Data Type:** Date [dcterms:created] | Label: Earliest Date of Resource*
 
 **Definition:** Earliest production date of an original archival document that has been digitized, expressed in yyyy/mm/dd format.
 
 **Comments:** Recommended best practice is to use an encoding scheme, such as the W3CDTF profile of ISO 8601 [W3CDTF]
 
-##Latest Date
-**Data Type:** Date [dcterms:created]
+### Latest Date
+**Data Type:** Date [dcterms:created] | Label: Latest Date of Resource*
 
 **Definition:** Latest date for the creation of an original archival document that has been digitized, expressed in yyyy/mm/dd format.
 
-**Comments:** This is used for archival documents created during a span of time, for example field notebooks.
+This is used for archival documents created during a span of time, for example field notebooks.
 
-##Dimensions
-**Data Type:** Multi-text [dcterms:extent]
+### Dimensions
+**Data Type:** Multi-text [dcterms:extent] | Label: Dimensions
 
 **Definition:** Measured size of an original archival document that has been digitized.
 
-**Comments:** For Isthmia: Measurements for photographs, slides, negatives, maps and books are in meters written as whole numbers or decimal fractions to the nearest millimeter.
-
-Required format: Type of measurement: numerical value unit of measurement
-
-_For example:_
-
-_Length: 0.279 m_
-
-_Width: 0.216 m_
-
 Document project specific guidelines for recording information in this field.
+
+Recommended format: Type of measurement: numerical value unit of measurement
+_For example:_
+_length: 0.279 m_
+_width: 0.216 m_
+
+**Comments:** For Isthmia: Measurements for photographs, slides, negatives, maps and books are in **meters** written as whole numbers or decimal fractions to the nearest **millimeter**.
 
 For recommendations to standardize and document approach to this field, click [here.](https://docs.google.com/do cument/d/1MYZkYRpIVnD_SVCgFvuHsu1Df- RPziPdHs5Ufzqs9F8/edit? usp=sharing)
 
-##Language
-**Data Type:** Multi-list [dcterms:language]
+### Language
+**Data Type:** Multi-list [dcterms:language] | Label: Language(s)*
 
 **Definition:** Language(s) of the resource itself.
 
-**Comments:** Recommended best practice is to use a controlled vocabulary.
+Define local controlled vocabulary for each project.
 
-Isthmia choices: English | Greek...
+**Comments:** Isthmia choices: English | Greek...
 
 [Click here for full list of Isthmia terms.](https://docs.google.com/spreadsheets/d/1VdOipeBvhOLRHo69wfv-vMAhpDqRbDEsdOyqmxpOm8Y/edit#gid=956026279)
 
-##Description
-**Data Type:** Text [dcterms:description]
+### Description
+**Data Type:** Text [dcterms:description] | Label: Description of Resource
 
 **Definition:** Characteristics of an original archival document that has been digitized.
 
-##Transcription
-**Date Type:** Text [not DC]
+### Transcription
+**Date Type:** Text [not DC] | Label: Transcription*
 
 **Definition:** Typed representation of words written in and/or on the document or resource.  
 
-**Comments:** Will not display on the frontend
+Will not display on the frontend
 
-##Pages
-**Data Type:** Text
+### Pages
+**Data Type:** Text | Label: Number of Pages
 
 **Definition:** Number of pages in the document or resource.
 
-**Comments:** Use numeric expression only.
+Use numeric expression only.
 
 Use for all resources in repository including documents, images, maps, and photographs.
 
-##Condition
-**Data Type:** List
+### Condition
+**Data Type:** List | Label: None - not displayed
 
 **Definition:** Description of current physical state of original archival document that has been digitized.
 
-**Comments:** Choices: Good | Fair | Poor...
+This fixed ARCS controlled vocabulary cannot be changed.
+
+**Comments:** ARCS choices: Good | Fair | Poor
 
 [Click here for full list of Isthmia terms.](https://docs.google.com/spreadsheets/d/1VdOipeBvhOLRHo69wfv-vMAhpDqRbDEsdOyqmxpOm8Y/edit#gid=956026279)
 
-##Rights
-**Data Type:** Text [dcterms:rights]
+### Rights
+**Data Type:** Text [dcterms:rights] | Label: Rights
 
 **Definition:** Information about rights management; may include copyright and other intellectual property statements required for use regarding the resource and/or its associated electronic file.
 
 **Comments:** For Isthmia use the following CC license:
 Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
 
-##Rights Holder
-**Data Type:** Multi-list [dcterms:rightsHolder]
+### Rights Holder
+**Data Type:** Multi-list [dcterms:rightsHolder] | Label: Rights Holder
 
 **Definition:** Person or organization owning or managing rights over the resource.
 
-##Permissions
-**Data Type:** List
+### Permissions
+**Data Type:** List | Label: None - not displayed
 
 **Definition:** Defines record-viewing privileges; specifies the type of user who can access this Resource record. 
 
-**Comments:** Options: 
-Public [open web];
-Member [logged into ARCS];
-Special [designated by Admin; based on ARCS username]
+This fixed ARCS controlled vocabulary cannot be changed.
 
 "Special" usernames are included in "Special Permissions" field of Resource record. ARCS Admin designates "Special Permission" users.
+
+**Comments:** ARCS choices: 
+Public = open web
+Member = logged into ARCS
+Special = designated by Admin; based on ARCS username
 
 [Click here for full list of Isthmia terms.](https://docs.google.com/a/msu.edu/spreadsheets/d/1VdOipeBvhOLRHo69wfv-vMAhpDqRbDEsdOyqmxpOm8Y/edit?usp=sharing)
 
