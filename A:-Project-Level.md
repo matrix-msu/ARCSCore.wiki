@@ -141,6 +141,3 @@ This field should be inclusive of data recorded in RESOURCE: Archaeological Cult
 **Data Type:** Multi-list | Label: Permitting Heritage Body
 
 **Definition:** Name of the heritage body granting permission for project.
-
-### Comments
-Define these fields as completely as possible at the time of the initial setup of ARCS for a project, but any relevant metadata omitted at this point can be entered for an individual resource and used to supplement/edit a field at a later time. 
