@@ -83,7 +83,7 @@ percent of diameter preserved
 
 **Comments:** Document project specific guidelines for recording information in this field.
 
-For recommendations to standardize and document approach to this field, click [here.](https://docs.google.com/do cument/d/1MYZkYRpIVnD_ SVCgFvuHsu1Df- RPziPdHs5Ufzqs9F8/edit?u sp=sharing)
+For recommendations to standardize and document approach to this field, see: https://docs.google.com/document/d/1MYZkYRpIVnD_SVCgFvuHsu1Df-RPziPdHs5Ufzqs9F8/edit?usp=sharing 
 
 ### Artifact - Structure Geolocation
 **Data Type:** Multi-text | Label: Artifact/Structure Coordinates
@@ -94,7 +94,7 @@ Formatting: Latitude,Longitude
 
 For example: _41.255678,13.435335_
 
-**Comments:** Use [this site](http://www.latlong.net/) for latitude and longitude coordinates.
+**Comments:** Use this site for latitude and longitude coordinates: http://www.latlong.net/
 
 N.B. There is no space between the coordinate pair -- only a comma.
 
@@ -144,7 +144,7 @@ Define local controlled vocabulary for each project.
 
 **Definition:** Index number for artifact or structure color.
 
-**Comments:** Use [this site](http://munsell.com/color- blog/category/color- matching-standards/) for Munsell Color Standard.
+**Comments:** Use this site for Munsell Color Standard: http://munsell.com/color-blog/category/color-matching-standards/ 
 
 ### Artifact - Structure Date
 **Data Type:** Date | Label: Precise Date of Artifact/Structure
@@ -158,7 +158,7 @@ Define local controlled vocabulary for each project.
 
 Define or identify controlled vocabulary for each project.
 
-**Comments:** ARCS recommends consulting the Getty's General Subject Terms in Categories for the Description of Works of Art (http://www.getty.edu/resea rch/publications/electronic_ publications/cdwa/18subjec t.html#general)
+**Comments:** ARCS recommends consulting the Getty's General Subject Terms in Categories for the Description of Works of Art (http://www.getty.edu/resea rch/publications/electronic_ publications/cdwa/18subject.html#general)
 
 Not used for Isthmia
 
